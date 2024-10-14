@@ -1,2 +1,0 @@
-| explosionSound Effects |
-| ------------- |
