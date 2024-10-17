@@ -10,6 +10,8 @@ This repository provides a regularly updated collection of game files from **War
 - Insight into the functionality of in-game entities (missiles, vehicles, planes, etc.).<br>
 ---
 ## References:
+### These are Updated (and _mostly_ better) reference files like the ones from the [War Thunder Wiki](https://wiki.warthunder.com/CDK_Reference)
+
 - [[Bullet type Reference|Bullet-type-Reference]]
 - [[Explosive type Reference|Explosive-type-Reference]]
 - [[Guidancesfx Reference|Guidancesfx-Effects-Reference]]
