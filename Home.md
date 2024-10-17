@@ -27,4 +27,5 @@ This project is for research and educational purposes.
 ## Need Help?
 - For discussions and assistance, visit [The WTPU](https://discord.gg/qYZjehfMjB) or [Avarik's Discord](https://discord.gg/H2SRCxtTGg) and ask for the CDK enjoyer role.
 
+- If you have anything that could be added, create a [issue](https://github.com/War-Thunder-Player-Union/WarThunder-Datamine-With-working-code/issues) i am always open to new ideas additions and improvements.
 ---
