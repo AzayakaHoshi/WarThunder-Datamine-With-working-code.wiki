@@ -10,10 +10,10 @@ This repository provides a regularly updated collection of game files from **War
 ## References:
 - [[Bullet type Reference|Bullet-type-Reference]]
 - [[Explosive type Reference|Explosive-type-Reference]]
-- [[Guidancesfx Reference|Guidancesfx-Reference]]
+- [[Guidancesfx Reference|Guidancesfx-Effects-Reference]]
 - [[Icon type Reference|Icon-type-Reference]]
 - [[Mesh Reference|Mesh-Reference]]
-- [[Othersound Reference|Othersound-Reference]]
+- [[Othersound Reference|Othersound-Effects-Reference]]
 - [[Stat type Reference|Stat-type-Reference]]
 - [[Visual Effect Reference|Visual-Effect-Reference]]
 
