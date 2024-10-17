@@ -1,12 +1,14 @@
 # Welcome to the WarThunder Coding Datamine
-
+---
 This repository provides a regularly updated collection of game files from **War Thunder**, focusing on in-game data related to **vehicles, weapons, and entities** (e.g., missiles, planes, bombs, rockets). The datamine is intended for research purposes to understand how these entities function in the game’s code.
-
+---
 ## Features:
-- Automatic updates with the latest vehicle and weapon data. (This datamine might be behind [@gszabi99](https://github.com/gszabi99/War-Thunder-Datamine) go to that datamine for the most up to date information) 
-- Algorithm-based data extraction for entities, though some effects may be misclassified.
-- Insight into the functionality of in-game entities (missiles, vehicles, planes, etc.).
+- Automatic updates with the latest vehicle and weapon data. (This datamine might be behind [@gszabi99](https://github.com/gszabi99/War-Thunder-Datamine) go to that datamine for the most up to date information)<br>
 
+- Algorithm-based data extraction for entities, though some effects may be misclassified.<br>
+
+- Insight into the functionality of in-game entities (missiles, vehicles, planes, etc.).<br>
+---
 ## References:
 - [[Bullet type Reference|Bullet-type-Reference]]
 - [[Explosive type Reference|Explosive-type-Reference]]
@@ -16,7 +18,7 @@ This repository provides a regularly updated collection of game files from **War
 - [[Othersound Reference|Othersound-Effects-Reference]]
 - [[Stat type Reference|Stat-type-Reference]]
 - [[Visual Effect Reference|Visual-Effect-Reference]]
-
+---
 ### Note:
 This project is for research and educational purposes.
 
