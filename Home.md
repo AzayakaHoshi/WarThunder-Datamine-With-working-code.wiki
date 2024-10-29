@@ -14,12 +14,12 @@ This repository provides a regularly updated collection of game files from **War
 
 - [[Bullet type Reference|Bullet-type-Reference]]
 - [[Explosive type Reference|Explosive-type-Reference]]
-- [[Guidancesfx Reference|Guidancesfx-Effects-Reference]]
+- [[GuidanceSfx Reference|GuidanceSfx-Reference]]
 - [[Icon type Reference|Icon-type-Reference]]
 - [[Mesh Reference|Mesh-Reference]]
-- [[Othersound Reference|Othersound-Effects-Reference]]
+- [[OtherSound Reference|OtherSound-Reference]]
 - [[Stat type Reference|Stat-type-Reference]]
-- [[Visual Effect Reference|Visual-Effect-Reference]]
+- [[Visual Effect Reference|fx-field-Reference]]
 ---
 ### Note:
 This project is for research and educational purposes.
