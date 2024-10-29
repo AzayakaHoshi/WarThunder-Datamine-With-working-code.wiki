@@ -3,8 +3,11 @@
 | accordion |
 | agitation_translation |
 | bomb_expl_100kg |
+| carousel |
 | civil_defence |
 | deer |
+| duna_mini_nuke |
+| explosion_midair_tiny |
 | explosion_ship_big |
 | explosion_ship_big_ammo |
 | explosion_ship_big_ammo_second |
@@ -26,7 +29,9 @@
 | fire_base_napalm_medium |
 | fire_base_napalm_tiny |
 | fire_candle_cake |
+| fire_small_zero_gravity |
 | fire_tank_ammo_gun_fire |
+| fire_tank_ammo_gun_fire_cmps_fx |
 | fire_tank_napalm_smal |
 | frosty_aura_big |
 | frosty_aura_med |

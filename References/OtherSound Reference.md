@@ -164,6 +164,8 @@
 | atgm_ussr |
 | atgm_zt3a2 |
 | bm_13 |
+| cannon_dev |
+| cannon_mk1 |
 | cannon_rail |
 | cannon_sonic |
 | chaff_launcher_outside |
@@ -172,6 +174,7 @@
 | flare_launcher_outside |
 | gramophone |
 | grenade_launcher |
+| gui_bns_fail0 |
 | laser_ir |
 | launcher |
 | npc_rifle_fire |

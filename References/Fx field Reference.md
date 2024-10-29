@@ -227,3 +227,4 @@
 | smoke_red |
 | smoke_shell_explosion |
 | special_snow_ball |
+| water_tank_foam |

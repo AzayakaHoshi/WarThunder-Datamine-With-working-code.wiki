@@ -1,5 +1,6 @@
 | SelfDestruction |
 | ------------- |
+| bullet_self_expl_zero_gravity |
 | explosion_air_selfexplosion_big |
 | explosion_air_selfexplosion_med |
 | explosion_air_selfexplosion_small |
