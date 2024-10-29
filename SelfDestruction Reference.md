@@ -1,9 +1,0 @@
-| SelfDestruction |
-| ------------- |
-| explosion_air_selfexplosion_big |
-| explosion_air_selfexplosion_med |
-| explosion_air_selfexplosion_small |
-| explosion_midair_small |
-| hit_133_205mm_heat |
-| hit_81_132mm_heat |
-| torpedo_explosion_unit_bubble |
