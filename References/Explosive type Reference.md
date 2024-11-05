@@ -10,6 +10,7 @@
 | hexal | 1.7 x TNT | 1.4 x TNT |
 | hmx | 1.656 x TNT | 1.5 x TNT |
 | ocfol | 1.62 x TNT | 1.47 x TNT |
+| afx_757 | 1.62 x TNT | 1.4 x TNT |
 | rdx | 1.6 x TNT | 1.4 x TNT |
 | h761 | 1.6 x TNT | 1.4 x TNT |
 | ha_41 | 1.6 x TNT | 1.4 x TNT |

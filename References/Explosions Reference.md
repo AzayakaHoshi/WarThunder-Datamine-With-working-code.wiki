@@ -4,8 +4,10 @@
 | bomb_expl_200kg |
 | explosion_midair_big |
 | explosion_midair_medium |
+| explosion_midair_rocket_big |
+| explosion_midair_rocket_medium |
+| explosion_midair_rocket_small |
 | explosion_midair_small |
-| explosion_midair_tiny |
 | hit_106_132mm_dirt_ap |
 | hit_106_132mm_metal_he |
 | hit_133_160mm_dirt_he |

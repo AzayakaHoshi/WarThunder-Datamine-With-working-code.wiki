@@ -225,6 +225,8 @@
 | nozzle_moving_3 |
 | siren |
 | smoke_red |
+| smoke_rocket_survived_engine |
+| smoke_rocket_survived_engine_small |
 | smoke_shell_explosion |
 | special_snow_ball |
-| water_tank_foam |
+| water_debris_foam |

@@ -46,6 +46,7 @@
 | 80_mm_hs_r80_sura_ui3 |
 | 80_mm_hs_r80_sura_us3_rocket |
 | 8_cm_oerlikon_rocket_ap |
+| 9a33m_rocket |
 | 9m113_rocket_deployed |
 | 9m114 |
 | 9m114_2 |
@@ -198,6 +199,7 @@
 | de_r4m_orkan_rocket |
 | de_r4m_pb2_rocket |
 | de_rz65_rocket |
+| de_sb2500 |
 | de_sc1800b |
 | de_sd_10a_bomb |
 | demolition_bomb |
@@ -333,6 +335,8 @@
 | il_600_phantom_drop_tank |
 | il_880l_rp825_drop_tank |
 | il_880l_rp825_drop_tank_ghost_grey |
+| ingwe_launcher |
+| ingwe_missile_optic |
 | ir_fakour_90_missile |
 | ir_sedjil |
 | ir_yasser_rocket |
@@ -493,6 +497,7 @@
 | pl_9 |
 | pylon_amx_tsc |
 | pylon_auf2 |
+| pylon_brimstone |
 | pylon_bru_3a |
 | pylon_clb4 |
 | pylon_der |
@@ -647,6 +652,7 @@
 | su_fab_500ts |
 | su_fab_50sv_37 |
 | su_fab_50sv_37_x |
+| su_grom_e1_missile_na |
 | su_kab_1500kg_kr_bomb |
 | su_kab_1500kg_l_bomb |
 | su_kab_500kr |
@@ -703,6 +709,7 @@
 | su_su24m_2000l_drop_tank |
 | su_su24m_3000l_drop_tank_left |
 | su_su24m_3000l_drop_tank_right |
+| su_upab_1500b |
 | su_vyihr_rocket |
 | su_zab_50fp_1942 |
 | su_zb_360 |
@@ -791,6 +798,7 @@
 | ufo_rocket |
 | ufobomb500 |
 | uk_1000lb_ap_redangel_rocket |
+| uk_1000lb_enhanced_paveway2_mk13 |
 | uk_1000lb_gbu_16_mk13_paveway_2 |
 | uk_1000lb_ld_he_mc_mk_1 |
 | uk_1000lb_mc_mk13_bomb_mk4_na |
@@ -845,6 +853,7 @@
 | uk_8000lb_hc_mkI_n33_bomb |
 | uk_8000lb_hc_mkI_n52_bomb |
 | uk_aj168_missile |
+| uk_brimstone_dual |
 | uk_container_cle_mk3 |
 | uk_fireflash_rocket |
 | uk_firestreak_rocket |
@@ -874,6 +883,7 @@
 | us_1000lb_anm65_cone |
 | us_1000lb_anm65a1 |
 | us_1000lb_anm65a1_rod |
+| us_1000lb_gbu32_usaf |
 | us_1000lb_mk9 |
 | us_1000lb_mk_83_air_na |
 | us_1000lb_mk_83_ldgp |
@@ -888,6 +898,7 @@
 | us_1600lb_ap_an_mk1 |
 | us_1600lb_ap_an_mk1_45 |
 | us_2000_lb_gbu_10_paveway_2 |
+| us_2000lb_anm66_cone |
 | us_2000lb_gbu31_v1b_usaf |
 | us_2000lb_gbu31_v1b_usnavy |
 | us_2000lb_gbu_15v1 |
@@ -902,6 +913,7 @@
 | us_250lb_mk_81_snakeye_na |
 | us_280gal_drop_tank |
 | us_280gal_drop_tank_light |
+| us_285lb_gbu_39_na |
 | us_2_75in_ffar |
 | us_2_75in_hvar |
 | us_3000lb_m118 |
@@ -968,6 +980,7 @@
 | us_apkws_m151_missile |
 | us_apkws_m282_missile |
 | us_bgm_71_tow_rocket_heli |
+| us_bru61 |
 | us_crv7_ra79_rocket |
 | us_crv7_wdu_5001_rocket |
 | us_gbu_16 |

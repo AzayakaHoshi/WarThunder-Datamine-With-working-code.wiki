@@ -34,6 +34,7 @@
 | bombs_heavy_high_drag_group_x4 |
 | bombs_heavy_middle |
 | bombs_heavy_middle_black |
+| bombs_heavy_middle_drag_group |
 | bombs_heavy_middle_group |
 | bombs_heavy_middle_ltc_pod |
 | bombs_heavy_middle_maws_ltc_pod |
@@ -54,6 +55,7 @@
 | bombs_large_m54 |
 | bombs_middle |
 | bombs_middle_group |
+| bombs_middle_group_m54 |
 | bombs_middle_group_x2 |
 | bombs_middle_group_x2_m54 |
 | bombs_middle_group_x4 |
@@ -77,6 +79,15 @@
 | bombs_middle_ltc_pod_group |
 | bombs_middle_m54 |
 | bombs_middle_maws_ltc_pod_group |
+| bombs_ptb_fuse_glide_guided_bomb_small_jdam_group_x8 |
+| bombs_ptb_fuse_guided_bomb_heavy_middle_jdam_group_x2 |
+| bombs_ptb_fuse_guided_bomb_heavy_middle_laser_group_x2 |
+| bombs_ptb_fuse_guided_bomb_middle_laser_group_x4 |
+| bombs_ptb_fuse_guided_bomb_small_laser |
+| bombs_ptb_fuse_heavy_middle_drag_group_x2 |
+| bombs_ptb_fuse_heavy_middle_group_x2 |
+| bombs_ptb_fuse_middle_group_x6 |
+| bombs_ptb_fuse_middle_high_drag_group_x6 |
 | bombs_ptb_fuse_small_group_x6 |
 | bombs_ptb_fuse_small_high_drag_group_x6 |
 | bombs_small |
@@ -106,6 +117,9 @@
 | gau_19_new |
 | glide_bombs_large |
 | glide_bombs_middle |
+| glide_guided_bomb_small_jdam_group_x4 |
+| glide_guided_bomb_small_jdam_group_x8 |
+| glide_rockets_middle |
 | guided_bomb_green |
 | guided_bomb_green_ltc_pod |
 | guided_bomb_grey |
@@ -114,6 +128,7 @@
 | guided_bomb_heavy_middle_jdam_group_x2 |
 | guided_bomb_heavy_middle_jdam_ltc_pod |
 | guided_bomb_heavy_middle_laser |
+| guided_bomb_heavy_middle_laser_group_x2 |
 | guided_bomb_large_jdam |
 | guided_bomb_large_laser |
 | guided_bomb_large_laser_x2 |
@@ -124,6 +139,7 @@
 | guided_bomb_middle_laser |
 | guided_bomb_middle_laser_group_x2 |
 | guided_bomb_middle_laser_group_x3 |
+| guided_bomb_middle_laser_group_x4 |
 | guided_bomb_middle_laser_x2 |
 | guided_bomb_red |
 | guided_bomb_small_laser |
@@ -165,6 +181,7 @@
 | missile_air_to_uni_large_group_x4 |
 | missile_air_to_uni_middle |
 | missile_air_to_uni_middle_x3 |
+| missile_air_to_uni_smal |
 | missile_air_to_uni_x3 |
 | missile_type_b_air_to_air |
 | missile_type_b_air_to_air_group |
@@ -200,6 +217,7 @@
 | napalm_middle_group_x2 |
 | napalm_middle_group_x3 |
 | napalm_middle_group_x4 |
+| napalm_middle_group_x6 |
 | napalm_small |
 | napalm_small_group_x2 |
 | nar_ap_block |
@@ -238,7 +256,9 @@
 | ptb_bombs_small_group |
 | ptb_fuse |
 | ptb_fuse_missile_type_b_air_to_air_midrange |
+| ptb_fuse_missile_type_b_air_to_air_midrange_group_x2 |
 | ptb_fuse_missile_type_f_air_to_air_midrange |
+| ptb_fuse_missile_type_f_air_to_air_midrange_group_x2 |
 | ptb_missile_type_c_air_to_air_group |
 | rls |
 | rockets_ap_large |

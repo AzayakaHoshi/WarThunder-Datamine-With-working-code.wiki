@@ -50,6 +50,9 @@
 | ship_fire_huge |
 | ship_fire_massive |
 | ship_fire_medium |
+| ship_fire_nosmoke_big |
+| ship_fire_nosmoke_medium |
+| ship_fire_nosmoke_small |
 | ship_fire_small |
 | ship_fire_tiny |
 | ship_smoke_big |

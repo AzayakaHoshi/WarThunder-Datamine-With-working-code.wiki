@@ -18,4 +18,5 @@
 | hit_81_105mm_water_ap |
 | hit_81_105mm_water_he |
 | hit_8_11mm_water |
+| smoke_red |
 | smoke_shell_explosion |
