@@ -34,7 +34,6 @@
 | bombs_heavy_high_drag_group_x4 |
 | bombs_heavy_middle |
 | bombs_heavy_middle_black |
-| bombs_heavy_middle_drag_group |
 | bombs_heavy_middle_group |
 | bombs_heavy_middle_ltc_pod |
 | bombs_heavy_middle_maws_ltc_pod |
@@ -82,6 +81,7 @@
 | bombs_ptb_fuse_glide_guided_bomb_small_jdam_group_x8 |
 | bombs_ptb_fuse_guided_bomb_heavy_middle_jdam_group_x2 |
 | bombs_ptb_fuse_guided_bomb_heavy_middle_laser_group_x2 |
+| bombs_ptb_fuse_guided_bomb_middle_jdam_group_x3 |
 | bombs_ptb_fuse_guided_bomb_middle_laser_group_x4 |
 | bombs_ptb_fuse_guided_bomb_small_laser |
 | bombs_ptb_fuse_heavy_middle_drag_group_x2 |
@@ -119,7 +119,7 @@
 | glide_bombs_middle |
 | glide_guided_bomb_small_jdam_group_x4 |
 | glide_guided_bomb_small_jdam_group_x8 |
-| glide_rockets_middle |
+| glide_guided_bomb_small_jdam_maws_ltc_pod_group_x4 |
 | guided_bomb_green |
 | guided_bomb_green_ltc_pod |
 | guided_bomb_grey |
@@ -127,6 +127,7 @@
 | guided_bomb_heavy_middle_jdam |
 | guided_bomb_heavy_middle_jdam_group_x2 |
 | guided_bomb_heavy_middle_jdam_ltc_pod |
+| guided_bomb_heavy_middle_jdam_maws_ltc_pod |
 | guided_bomb_heavy_middle_laser |
 | guided_bomb_heavy_middle_laser_group_x2 |
 | guided_bomb_large_jdam |
@@ -135,6 +136,7 @@
 | guided_bomb_middle_jdam |
 | guided_bomb_middle_jdam_group_x2 |
 | guided_bomb_middle_jdam_group_x2_ltc_pod |
+| guided_bomb_middle_jdam_group_x2_maws_ltc_pod |
 | guided_bomb_middle_jdam_group_x3 |
 | guided_bomb_middle_laser |
 | guided_bomb_middle_laser_group_x2 |
@@ -236,6 +238,7 @@
 | nar_ap_special_group_x3 |
 | nar_ap_type_b_block |
 | nar_he_large |
+| nar_he_middle |
 | nar_he_small |
 | nar_he_small_group_x3 |
 | nar_he_special |

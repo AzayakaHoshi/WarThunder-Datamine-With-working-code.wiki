@@ -1,6 +1,7 @@
 | Explosive Type | TNT Equivalent | Blast Potential |
 |----------------|----------------|----------------|
 | hlp_n | 10.23 x TNT | 9.24 x TNT |
+| jhl_2 | 1.75 x TNT | 1.3 x TNT |
 | h5_fp02 | 1.7 x TNT | 1.41 x TNT |
 | h10 | 1.7 x TNT | 1.4 x TNT |
 | h5 | 1.7 x TNT | 1.4 x TNT |

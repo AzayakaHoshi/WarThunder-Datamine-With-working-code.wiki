@@ -5,8 +5,9 @@
 | armoured_glass |
 | camp_tanks |
 | event/anniversary_11/effects/torpedo_launch |
+| explosion_midair_big |
+| explosion_midair_medium |
 | explosion_midair_small |
-| explosion_midair_tiny |
 | fires_star_shell |
 | gripen_passby |
 | hit_106_132mm_dirt_ap |

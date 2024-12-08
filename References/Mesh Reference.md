@@ -47,6 +47,7 @@
 | 80_mm_hs_r80_sura_us3_rocket |
 | 8_cm_oerlikon_rocket_ap |
 | 9a33m_rocket |
+| 9a33m_rocket_deployed |
 | 9m113_rocket_deployed |
 | 9m114 |
 | 9m114_2 |
@@ -525,7 +526,19 @@
 | rb_56_bill_2_rocket_deployed |
 | rb_75_missile |
 | rbs_70_rocket_deployed |
+| ro_540l_iar_93_drop_tank |
 | ro_57_4 |
+| ro_a_91_missile |
+| ro_ba_100kg_bomb_45 |
+| ro_ba_250kg_bomb_45 |
+| ro_ba_500kg_bomb_45 |
+| ro_be_50kg_bomb_45 |
+| ro_lmb_3_pylon |
+| ro_lpr_122_launcher_l |
+| ro_lpr_122_launcher_r |
+| ro_lpr_16_57_launcher |
+| ro_lpr_32_57_launcher |
+| ro_prn_122_rocket |
 | rocket_375mm_erika |
 | rocket_90ssm_1b |
 | rocket_9k32m_strela |
@@ -655,8 +668,12 @@
 | su_grom_e1_missile_na |
 | su_kab_1500kg_kr_bomb |
 | su_kab_1500kg_l_bomb |
+| su_kab_1500kg_lg_bomb |
+| su_kab_250lg |
+| su_kab_500k08b |
 | su_kab_500kr |
 | su_kab_500l |
+| su_kab_500lg |
 | su_kab_500se |
 | su_kh38_ml_missile |
 | su_kh38_mt_missile |
@@ -798,7 +815,6 @@
 | ufo_rocket |
 | ufobomb500 |
 | uk_1000lb_ap_redangel_rocket |
-| uk_1000lb_enhanced_paveway2_mk13 |
 | uk_1000lb_gbu_16_mk13_paveway_2 |
 | uk_1000lb_ld_he_mc_mk_1 |
 | uk_1000lb_mc_mk13_bomb_mk4_na |
@@ -834,6 +850,7 @@
 | uk_4000lb_hc_mk4_bomb |
 | uk_4000lb_mc_mk1_mk2_bomb |
 | uk_500lb_as_mk4 |
+| uk_500lb_enhanced_paveway_4_bomb |
 | uk_500lb_he_mc_mk2 |
 | uk_500lb_mc_mk1_mk4_long_tail_bomb |
 | uk_500lb_sap_mk2_ap |
@@ -884,6 +901,7 @@
 | us_1000lb_anm65a1 |
 | us_1000lb_anm65a1_rod |
 | us_1000lb_gbu32_usaf |
+| us_1000lb_gbu48_enhanced_paveway2 |
 | us_1000lb_mk9 |
 | us_1000lb_mk_83_air_na |
 | us_1000lb_mk_83_ldgp |
@@ -901,7 +919,9 @@
 | us_2000lb_anm66_cone |
 | us_2000lb_gbu31_v1b_usaf |
 | us_2000lb_gbu31_v1b_usnavy |
+| us_2000lb_gbu50_enhanced_paveway |
 | us_2000lb_gbu_15v1 |
+| us_2000lb_gbu_27 |
 | us_2000lb_gbu_8_hobos |
 | us_2000lb_mk_84_air_na |
 | us_2000lb_mk_84_ldgp |
@@ -927,6 +947,8 @@
 | us_500_lb_gbu_12_paveway_2 |
 | us_500lb_anm64a1 |
 | us_500lb_anm64a1_rod |
+| us_500lb_gbu54_usaf |
+| us_500lb_gbu_49_late |
 | us_500lb_mk77_mod2 |
 | us_500lb_mk77_mod4 |
 | us_500lb_mk_82_air_na |
