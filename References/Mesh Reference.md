@@ -178,6 +178,7 @@
 | cirit_launcher |
 | cirit_launcher_2 |
 | cirit_missile |
+| de_1000l_ef2000_drop_tank |
 | de_1500l_drop_tank |
 | de_1500l_mfg_drop_tank |
 | de_210mm |
@@ -247,17 +248,22 @@
 | fr_1200l_rp36_drop_tank_aluminium |
 | fr_1200l_rp36_drop_tank_desert |
 | fr_1200l_rp36_drop_tank_gray |
+| fr_125kg_gbu_58_paveway_2 |
 | fr_1300l_rp522_drop_tank |
 | fr_1300l_rp62_drop_tank |
 | fr_130_samp_mk_81 |
 | fr_150_i2_navale |
 | fr_1700l_rp30_drop_tank |
+| fr_2000l_rpl_741_rafale_drop_tank |
 | fr_200kg |
 | fr_2500l_m4000_drop_tank_001 |
 | fr_2500l_m4000_drop_tank_002 |
 | fr_250_samp_mk_82 |
 | fr_250_samp_type_25 |
 | fr_250_samp_type_25_retarded_na |
+| fr_250kg_aasm_250_hammer_inertiel |
+| fr_250kg_aasm_250_hammer_ir |
+| fr_250kg_aasm_250_hammer_laser |
 | fr_310l_alpha_jet_drop_tank |
 | fr_400_samp_type_21_a |
 | fr_400_samp_type_21_retarded_na |
@@ -268,6 +274,8 @@
 | fr_500kg_2 |
 | fr_500kg_3 |
 | fr_500kg_3_1 |
+| fr_500kg_aasm_500_hammer_ir |
+| fr_500kg_aasm_500_hammer_laser |
 | fr_50kg_a |
 | fr_50kg_dt2 |
 | fr_50kg_gammn |
@@ -297,6 +305,7 @@
 | gn_502cdd_rocket_deployed |
 | grenade_L8 |
 | grenade_galix_13 |
+| grenade_galix_13_60mm |
 | grenade_germ_76mm |
 | grenade_iron_fist |
 | grenade_sdi |
@@ -505,6 +514,7 @@
 | pylon_dual_r550_tank_001 |
 | pylon_dual_r550_tank_002 |
 | pylon_fer |
+| pylon_kfir_central_3000lb |
 | pylon_lbmr |
 | pylon_m2000_auf2 |
 | pylon_m4000_9b |
@@ -513,6 +523,7 @@
 | pylon_napgach |
 | pylon_pm3 |
 | pylon_pm3_5ba |
+| pylon_rafale_at_730 |
 | pylon_ter9a |
 | python_3 |
 | python_4_missile |
@@ -601,6 +612,7 @@
 | skyfire_70_he_m2 |
 | space_aerosol_grenade |
 | space_missile |
+| spear_launcher |
 | spike_er2_rocket_deployed |
 | spike_er_rocket |
 | spike_launcher_2 |
@@ -647,6 +659,7 @@
 | su_fab_100m43 |
 | su_fab_100sv |
 | su_fab_100sv_x |
+| su_fab_1500_m54 |
 | su_fab_1500m_46 |
 | su_fab_250m43 |
 | su_fab_250m54 |
@@ -654,6 +667,7 @@
 | su_fab_250m_46 |
 | su_fab_250sv |
 | su_fab_250sv_x |
+| su_fab_3000_m54 |
 | su_fab_3000m_46 |
 | su_fab_500m43 |
 | su_fab_500m_44 |
@@ -726,6 +740,7 @@
 | su_su24m_2000l_drop_tank |
 | su_su24m_3000l_drop_tank_left |
 | su_su24m_3000l_drop_tank_right |
+| su_umpk_fab_3000m54_na |
 | su_upab_1500b |
 | su_vyihr_rocket |
 | su_zab_50fp_1942 |
@@ -758,6 +773,7 @@
 | tc_1l_rocket_deployed |
 | telson12 |
 | telson22 |
+| tmc_adapter |
 | toon_fab_100sv |
 | toon_ros_82_497_rocket |
 | tornado_pylon_tsc |
@@ -916,6 +932,7 @@
 | us_1600lb_ap_an_mk1 |
 | us_1600lb_ap_an_mk1_45 |
 | us_2000_lb_gbu_10_paveway_2 |
+| us_2000lb_agm_130a |
 | us_2000lb_anm66_cone |
 | us_2000lb_gbu31_v1b_usaf |
 | us_2000lb_gbu31_v1b_usnavy |
@@ -948,6 +965,7 @@
 | us_500lb_anm64a1 |
 | us_500lb_anm64a1_rod |
 | us_500lb_gbu54_usaf |
+| us_500lb_gbu_22_paveway_iii |
 | us_500lb_gbu_49_late |
 | us_500lb_mk77_mod2 |
 | us_500lb_mk77_mod4 |

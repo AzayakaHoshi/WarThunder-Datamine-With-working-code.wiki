@@ -19,6 +19,7 @@
 | trialen_105 | 1.6 x TNT | 1.2 x TNT |
 | trialen_106 | 1.6 x TNT | 1.2 x TNT |
 | hbx | 1.6 x TNT | 1.2 x TNT |
+| tgag_5 | 1.6 x TNT | 1.5 x TNT |
 | tgaf_5 | 1.6 x TNT | 1.5 x TNT |
 | tgaf_5m | 1.6 x TNT | 1.5 x TNT |
 | okfol_3_5 | 1.598 x TNT | 1.4475 x TNT |

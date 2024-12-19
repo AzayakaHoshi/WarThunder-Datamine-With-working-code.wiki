@@ -224,6 +224,7 @@
 | nozzle_moving |
 | nozzle_moving_2 |
 | nozzle_moving_3 |
+| nozzle_turning |
 | siren |
 | smoke_red |
 | smoke_rocket_survived_engine |

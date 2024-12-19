@@ -115,11 +115,13 @@
 | doublebarreled_box |
 | flir_container |
 | gau_19_new |
+| glide_bombs_heavy |
 | glide_bombs_large |
 | glide_bombs_middle |
 | glide_guided_bomb_small_jdam_group_x4 |
 | glide_guided_bomb_small_jdam_group_x8 |
 | glide_guided_bomb_small_jdam_maws_ltc_pod_group_x4 |
+| guided_bomb_black |
 | guided_bomb_green |
 | guided_bomb_green_ltc_pod |
 | guided_bomb_grey |
@@ -182,8 +184,11 @@
 | missile_air_to_uni_large_group |
 | missile_air_to_uni_large_group_x4 |
 | missile_air_to_uni_middle |
+| missile_air_to_uni_middle_group |
 | missile_air_to_uni_middle_x3 |
 | missile_air_to_uni_smal |
+| missile_air_to_uni_smal_group |
+| missile_air_to_uni_smal_x3 |
 | missile_air_to_uni_x3 |
 | missile_type_b_air_to_air |
 | missile_type_b_air_to_air_group |
