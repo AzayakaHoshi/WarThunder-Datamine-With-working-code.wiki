@@ -110,3 +110,19 @@ For more information, check the [Sharing User Content](sharing-user-content) gui
    Regular backups are highly recommended, especially for large or complex projects.
 
 For more advice and frequently asked questions, visit the [Helpful Tips and FAQs](helpful-tips-and-faqs) section.
+
+
+
+
+---
+
+
+
+this is a test for future additions to this wiki..
+
+
+**Avͫaͤrͫiͤk von Nom**'s War Thunder Modding Tutorial 1 - Introduction
+
+[![Avͫaͤrͫiͤk von Nom's War Thunder Modding Tutorial 1 - Introduction](https://img.youtube.com/vi/FkKPtkey91g/0.jpg)](https://www.youtube.com/watch?v=FkKPtkey91g)
+
+This Video goes through customizing a unit by giving them a custom skin
