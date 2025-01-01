@@ -1,5 +1,7 @@
 # unitplayeffect Reference
 
+ ignore both smoke_fx and alternative due to them having id's which were not filtered.
+
 ## All Effect Names
 
 - wreckageAircraftSplash
