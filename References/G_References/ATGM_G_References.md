@@ -1,139 +1,19 @@
 # ATGM References
 
-| Missile | Max G Pull |
-|---------|------------|
-| 100mm_atomic_hedgie_missile | 10.0 |
-| 103_milan | 7.0 |
-| 103_milan | 7.0 |
-| 110mm_spike_lr2 | 6.0 |
-| 110mm_spike_lr2 | 6.0 |
-| 110mm_spike_lr2 | 6.0 |
-| 115_milan_2 | 7.0 |
-| atgm_302 | 7.0 |
-| 120mm_type64 | Unknown |
-| 120mm_type64 | Unknown |
-| 125mm_9M113 | 7.5 |
-| 125mm_9M113 | 7.5 |
-| 125mm_9M14 | Unknown |
-| 120_aft_07 | 3.5 |
-| 125mm_rubin | 5.0 |
-| 125mm_hj_73 | Unknown |
-| 125mm_hj_73 | 3.5 |
-| 127_bgm_71_tow | 10.0 |
-| 127_bgm_71_itow | 10.0 |
-| 127mm_i_tow | 10.0 |
-| 127mm_atgm_tow | 10.0 |
-| 127mm_i_tow | 10.0 |
-| 152mm_tow_2 | 10.0 |
-| 152mm_tow_2 | 10.0 |
-| 127mm_i_tow | 10.0 |
-| 127mm_rb_55_b | 10.0 |
-| 127mm_rb_55_b | 10.0 |
-| 127mm_atgm_tow | 10.0 |
-| 127mm_swift | 5.0 |
-| 130mm_9m114 | 15.0 |
-| 130mm_9m114 | 10.0 |
-| 130mm_9m120 | 15.0 |
-| 136mm_k3s_hot | 7.0 |
-| 136mm_k3s_hot | 7.0 |
-| 136mm_k3s_hot | 7.0 |
-| 136mm_k3s_hot | 7.0 |
-| 142mm_acra | 10.0 |
-| 150mm_bill_2 | 15.0 |
-| 150mm_bill_2 | 15.0 |
-| 151mm_QN502CDD | 8.0 |
-| 152mm_19m220 | Unknown |
-| 152mm_9m123 | 10.0 |
-| 152mm_9m133 | 10.0 |
-| 152mm_hj9 | 10.0 |
-| 152mm_mim146 | 42.0 |
-| 152mm_mim146 | 42.0 |
-| type_79_atgm | 9.0 |
-| type_79_atgm | 9.0 |
-| 162mm_losat | 20.0 |
-| 164mm_lfk_ss_11 | Unknown |
-| 164mm_lfk_ss_11 | Unknown |
-| 164mm_lfk_ss_11 | Unknown |
-| 164mm_robot_52 | Unknown |
-| 170mm_bae_swingfire | Unknown |
-| 170mm_swingfire | Unknown |
-| 170mm_swingfire | Unknown |
-| 170mm_bae_swingfire | Unknown |
-| 180mm_3m7 | 5.0 |
-| 180mm_3m7 | 5.0 |
-| 70mm_QN201DD | 5.0 |
-| combat_track_missile | 15.0 |
-| nettuno_mk1_asw | Unknown |
-| 164mm_robot_52 | Unknown |
-| fr_ss_11 | 3.0 |
-| 9m120 | Unknown |
-| 178mm_agmf_hf | Unknown |
-| cn_akd_10 | 6.0 |
-| cn_akd_9 | 6.0 |
-| cn_akd_9 | 6.0 |
-| cn_ba_7 | 6.0 |
-| cn_ba_9 | 6.0 |
-| cn_fire_snake_90a_brm1 | 2.0 |
-| cn_hj_8a | 7.0 |
-| cn_hj_8c | 7.0 |
-| cn_hj_8e | 7.0 |
-| cn_hj_8e | 7.0 |
-| cn_hj_8h | 7.0 |
-| cn_hj_8l | 7.0 |
-| cn_hj_9 | 10.0 |
-| euro_atgw3 | 10.0 |
-| euro_hot | 7.0 |
-| euro_hot2 | 7.0 |
-| euro_hot3 | 7.0 |
-| euro_hot | 7.0 |
-| fr_ss_11 | 3.0 |
-| fr_ss_11 | 3.0 |
-| fr_ss_12 | 3.0 |
-| il_gatr | 4.0 |
-| rocket_90ssm_1b_launcher | Unknown |
-| ZT-3 Ingwe | 5.0 |
-| ZT-3 Ingwe | 5.0 |
-| spike_er | 4.0 |
-| su_3M11 | Unknown |
-| su_9M114 | 15.0 |
-| su_9M114 | 15.0 |
-| su_9M120 | 15.0 |
-| su_9M120 | 15.0 |
-| su_9M120 | 15.0 |
-| su_9M120 | 15.0 |
-| su_9M123 | 10.0 |
-| su_9M127 | 15.0 |
-| su_9M127 | 15.0 |
-| su_9m133_kornet | 10.0 |
-| su_9M14-2 | 3.5 |
-| su_9M14M | 3.5 |
-| su_9M14M | 3.5 |
-| su_9M17M | 5.0 |
-| su_9M17M | 5.0 |
-| su_9M17P | 5.0 |
-| swd_rb52 | 3.0 |
-| swd_rb53 | 2.5 |
-| swd_rb55b | 10.0 |
-| swd_rb55c | 10.0 |
-| swd_rb75 | 6.0 |
-| sws_flz_lwf_lb_82 | 6.0 |
-| tr_cirit_mpw_missile | 2.0 |
-| tr_l_umtas_missile | 2.5 |
-| tr_umtas_missile | 2.5 |
-| uk_brimstone_dm | 7.0 |
+## US Missiles
+
+| Missile         | Max G Pull |
+|-----------------|------------|
 | us_127mm_TOW | 10.0 |
 | us_127mm_TOW2 | 10.0 |
-| us_agm_12b_bullpup_heli | Unknown |
-| us_AGM_22 | 3.0 |
+| us_bgm_71_tow2_heli | 10.0 |
+| us_bgm_71_tow2_heli | 10.0 |
+| us_bgm_71_tow_heli | 10.0 |
+| us_bgm_71_tow_heli | 10.0 |
 | us_agm_65a | 6.0 |
 | us_agm_65b | 6.0 |
 | us_agm_65d | 6.0 |
 | us_agm_65h | 6.0 |
-| us_apkws_m282 | 2.0 |
-| us_bgm_71_tow2_heli | 10.0 |
-| us_bgm_71_tow2_heli | 10.0 |
-| us_bgm_71_tow_heli | 10.0 |
-| us_bgm_71_tow_heli | 10.0 |
 | us_hellfire_agm_114_a | 6.0 |
 | us_hellfire_agm_114_b | 6.0 |
 | us_hellfire_agm_114_b | 6.0 |
@@ -142,4 +22,59 @@
 | us_hellfire_agm_114_k | 6.0 |
 | us_hellfire_agm_114_k | 6.0 |
 | us_hellfire_agm_114_k | 6.0 |
-| zt_6_mokopa | 6.0 |
+| us_AGM_22 | 3.0 |
+| us_apkws_m282 | 2.0 |
+
+## SU Missiles
+
+| Missile         | Max G Pull |
+|-----------------|------------|
+| su_9M114 | 15.0 |
+| su_9M114 | 15.0 |
+| su_9M120 | 15.0 |
+| su_9M120 | 15.0 |
+| su_9M120 | 15.0 |
+| su_9M120 | 15.0 |
+| su_9M127 | 15.0 |
+| su_9M127 | 15.0 |
+| su_9M123 | 10.0 |
+| su_9m133_kornet | 10.0 |
+| su_9M17M | 5.0 |
+| su_9M17M | 5.0 |
+| su_9M17P | 5.0 |
+| su_9M14-2 | 3.5 |
+| su_9M14M | 3.5 |
+| su_9M14M | 3.5 |
+
+## FR Missiles
+
+| Missile         | Max G Pull |
+|-----------------|------------|
+| fr_ss_11 | 3.0 |
+| fr_ss_11 | 3.0 |
+| fr_ss_11 | 3.0 |
+| fr_ss_12 | 3.0 |
+
+## CN Missiles
+
+| Missile         | Max G Pull |
+|-----------------|------------|
+| cn_hj_9 | 10.0 |
+| cn_hj_8a | 7.0 |
+| cn_hj_8c | 7.0 |
+| cn_hj_8e | 7.0 |
+| cn_hj_8e | 7.0 |
+| cn_hj_8h | 7.0 |
+| cn_hj_8l | 7.0 |
+| cn_akd_10 | 6.0 |
+| cn_akd_9 | 6.0 |
+| cn_akd_9 | 6.0 |
+| cn_ba_7 | 6.0 |
+| cn_ba_9 | 6.0 |
+| cn_fire_snake_90a_brm1 | 2.0 |
+
+## IL Missiles
+
+| Missile         | Max G Pull |
+|-----------------|------------|
+| il_gatr | 4.0 |
