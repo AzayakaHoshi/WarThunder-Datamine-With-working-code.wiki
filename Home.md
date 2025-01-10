@@ -20,6 +20,12 @@ This repository provides a regularly updated collection of game files from **War
 - [[OtherSound Reference|OtherSound-Reference]]
 - [[Stat type Reference|Stat-type-Reference]]
 - [[Visual Effect Reference|fx-field-Reference]]
+
+
+## Weapon Information References
+- [[Air to Air G-Pull Reference | AAM_G_References ]]
+- [[Anti Tank Guided Missile G-Pull Reference | ATGM_G_References]]
+- [[Bomb G-Pull Reference | Bomb_G_References]]
 ---
 ### Note:
 This project is for research and educational purposes.
