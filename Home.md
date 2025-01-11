@@ -19,7 +19,7 @@ This repository provides a regularly updated collection of game files from **War
 - [[Mesh Reference|Mesh-Reference]]
 - [[OtherSound Reference|OtherSound-Reference]]
 - [[Stat type Reference|Stat-type-Reference]]
-- [[Visual Effect Reference|fx-field-Reference]]
+- [[Visual Effect Reference|fx-Reference]]
 
 
 ## Weapon Information References
