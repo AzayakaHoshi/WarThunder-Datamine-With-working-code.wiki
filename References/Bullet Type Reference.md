@@ -1,4 +1,4 @@
-| Bullet Type |
+| bulletType |
 | ------------- |
 | aam |
 | ac_shell_tank |

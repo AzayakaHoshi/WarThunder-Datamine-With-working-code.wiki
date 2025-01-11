@@ -1,4 +1,4 @@
-| Explosions |
+| explosionEffect |
 | ------------- |
 | bomb_expl_100kg |
 | bomb_expl_200kg |
