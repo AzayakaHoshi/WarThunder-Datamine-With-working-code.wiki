@@ -23,10 +23,8 @@
 | 9m133fm3_kornet | 10.0 | 6850.0 | 1.0 | 475.0 | 29.0 |
 | kh_25ml | 10.0 | 32550.0 | 2.0 | 17300.0 | 6.25 |
 | kh_25 | 8.0 | 24700.0 | 4.9 | no booster | no booster |
-| kh_25 | 8.0 | 24700.0 | 4.9 | no booster | no booster |
 | s_25l_rocket | 8.0 | 83000.0 | 2.35 | no booster | no booster |
 | s_25ld | 8.0 | 83000.0 | 2.35 | no booster | no booster |
-| kh_29l | 6.0 | 50800.0 | 4.5 | no booster | no booster |
 | kh_29l | 6.0 | 50800.0 | 4.5 | no booster | no booster |
 | kh_29t | 6.0 | 50800.0 | 4.5 | no booster | no booster |
 | kh_29td | 6.0 | 50800.0 | 4.5 | no booster | no booster |
