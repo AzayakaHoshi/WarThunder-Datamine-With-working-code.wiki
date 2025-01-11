@@ -10,7 +10,7 @@ This repository provides a regularly updated collection of game files from **War
 - Insight into the functionality of in-game entities (missiles, vehicles, planes, etc.).<br>
 ---
 ## References:
-### These are Updated (and _mostly_ better) reference files like the ones from the [War Thunder Wiki](https://wiki.warthunder.com/CDK_Reference)
+### These are Updated (and _mostly_ better) reference files like the ones from the [old War Thunder Wiki](https://old-wiki.warthunder.com/CDK_Reference)
 
 - [[Bullet type Reference|Bullet-type-Reference]]
 - [[Explosive type Reference|Explosive-type-Reference]]
@@ -23,9 +23,9 @@ This repository provides a regularly updated collection of game files from **War
 
 
 ## Weapon Information References
-- [[Air to Air G-Pull Reference | AAM_G_References ]]
-- [[Anti Tank Guided Missile G-Pull Reference | ATGM_G_References]]
-- [[Bomb G-Pull Reference | Bomb_G_References]]
+- [[Air to Air info  Reference | AAM_info_References ]]
+- [[Anti Tank Guided Missile info Reference | ATGM_info_References]]
+- [[Bomb info Reference | Bomb_info_References]]
 ---
 ### Note:
 This project is for research and educational purposes.
