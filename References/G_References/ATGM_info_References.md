@@ -30,12 +30,12 @@
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| us_127mm_TOW | 10.0 | 2800.0 | 1.6 | -inf | -inf|
-| us_127mm_TOW2 | 10.0 | 3590.0 | 1.6 | -inf | -inf|
-| us_bgm_71_tow2_heli | 10.0 | 3590.0 | 1.6 | -inf | -inf|
-| us_bgm_71_tow2_heli | 10.0 | 3590.0 | 1.6 | -inf | -inf|
-| us_bgm_71_tow_heli | 10.0 | 2800.0 | 1.6 | -inf | -inf|
-| us_bgm_71_tow_heli | 10.0 | 2800.0 | 1.6 | -inf | -inf|
+| us_127mm_TOW | 10.0 | 2800.0 | 1.6 | no booster | no booster|
+| us_127mm_TOW2 | 10.0 | 3590.0 | 1.6 | no booster | no booster|
+| us_bgm_71_tow2_heli | 10.0 | 3590.0 | 1.6 | no booster | no booster|
+| us_bgm_71_tow2_heli | 10.0 | 3590.0 | 1.6 | no booster | no booster|
+| us_bgm_71_tow_heli | 10.0 | 2800.0 | 1.6 | no booster | no booster|
+| us_bgm_71_tow_heli | 10.0 | 2800.0 | 1.6 | no booster | no booster|
 
 ## CN Missiles
 
@@ -61,14 +61,14 @@
 | us_agm_65b | 6.0 | 44497.3984 | 0.5 | 8899.4902 | 3.5|
 | us_agm_65d | 6.0 | 44497.3984 | 0.5 | 8899.4902 | 3.5|
 | us_agm_65h | 6.0 | 44497.3984 | 0.5 | 8899.4902 | 3.5|
-| us_hellfire_agm_114_a | 6.0 | 6830.0 | 3.0 | -inf | -inf|
-| us_hellfire_agm_114_b | 6.0 | 6830.0 | 3.0 | -inf | -inf|
-| us_hellfire_agm_114_b | 6.0 | 6830.0 | 3.0 | -inf | -inf|
-| us_hellfire_agm_114_c | 6.0 | 6830.0 | 3.0 | -inf | -inf|
-| us_hellfire_agm_114_f | 6.0 | 6830.0 | 3.0 | -inf | -inf|
-| us_hellfire_agm_114_k | 6.0 | 6830.0 | 3.0 | -inf | -inf|
-| us_hellfire_agm_114_k | 6.0 | 6830.0 | 3.0 | -inf | -inf|
-| us_hellfire_agm_114_k | 6.0 | 6830.0 | 3.0 | -inf | -inf|
+| us_hellfire_agm_114_a | 6.0 | 6830.0 | 3.0 | no booster | no booster|
+| us_hellfire_agm_114_b | 6.0 | 6830.0 | 3.0 | no booster | no booster|
+| us_hellfire_agm_114_b | 6.0 | 6830.0 | 3.0 | no booster | no booster|
+| us_hellfire_agm_114_c | 6.0 | 6830.0 | 3.0 | no booster | no booster|
+| us_hellfire_agm_114_f | 6.0 | 6830.0 | 3.0 | no booster | no booster|
+| us_hellfire_agm_114_k | 6.0 | 6830.0 | 3.0 | no booster | no booster|
+| us_hellfire_agm_114_k | 6.0 | 6830.0 | 3.0 | no booster | no booster|
+| us_hellfire_agm_114_k | 6.0 | 6830.0 | 3.0 | no booster | no booster|
 
 ## SU Missiles
 
@@ -82,7 +82,7 @@
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| il_gatr | 4.0 | 6064.0 | 1.1 | -inf | -inf|
+| il_gatr | 4.0 | 6064.0 | 1.1 | no booster | no booster|
 
 ## SU Missiles
 
@@ -111,10 +111,10 @@
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| cn_fire_snake_90a_brm1 | 2.0 | 8050.0 | 0.965 | -inf | -inf|
+| cn_fire_snake_90a_brm1 | 2.0 | 8050.0 | 0.965 | no booster | no booster|
 
 ## US Missiles
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| us_apkws_m282 | 2.0 | 6064.0 | 1.1 | -inf | -inf|
+| us_apkws_m282 | 2.0 | 6064.0 | 1.1 | no booster | no booster|

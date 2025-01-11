@@ -17,11 +17,11 @@
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| su_r_77 | 50.0 | 23000.0 | 6.0 | -inf | -inf|
-| su_r_77 | 50.0 | 23000.0 | 6.0 | -inf | -inf|
+| su_r_77 | 50.0 | 23000.0 | 6.0 | no booster | no booster|
+| su_r_77 | 50.0 | 23000.0 | 6.0 | no booster | no booster|
 | su_r_77_1 | 50.0 | 34500.0 | 2.0 | 18400.0 | 5.0|
-| su_rvv_ae | 50.0 | 23000.0 | 6.0 | -inf | -inf|
-| su_rvv_ae | 50.0 | 23000.0 | 6.0 | -inf | -inf|
+| su_rvv_ae | 50.0 | 23000.0 | 6.0 | no booster | no booster|
+| su_rvv_ae | 50.0 | 23000.0 | 6.0 | no booster | no booster|
 
 ## IL Missiles
 
@@ -38,10 +38,10 @@
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
 | su_pl8 | 40.0 | 37675.0 | 0.785 | 20500.0 | 2.85|
 | su_pl8 | 40.0 | 37675.0 | 0.785 | 20500.0 | 2.85|
-| su_r_73 | 40.0 | 13750.0 | 5.5 | -inf | -inf|
-| su_r_73 | 40.0 | 13750.0 | 5.5 | -inf | -inf|
-| su_r_73e | 40.0 | 13750.0 | 5.5 | -inf | -inf|
-| su_r_73e | 40.0 | 13750.0 | 5.5 | -inf | -inf|
+| su_r_73 | 40.0 | 13750.0 | 5.5 | no booster | no booster|
+| su_r_73 | 40.0 | 13750.0 | 5.5 | no booster | no booster|
+| su_r_73e | 40.0 | 13750.0 | 5.5 | no booster | no booster|
+| su_r_73e | 40.0 | 13750.0 | 5.5 | no booster | no booster|
 
 ## CN Missiles
 
@@ -57,26 +57,26 @@
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| fr_r_550_magic | 35.0 | 27000.0 | 2.0 | -inf | -inf|
-| fr_r_550_magic_2 | 35.0 | 25000.0 | 2.2 | -inf | -inf|
-| fr_r_550_magic_2 | 35.0 | 25000.0 | 2.2 | -inf | -inf|
+| fr_r_550_magic | 35.0 | 27000.0 | 2.0 | no booster | no booster|
+| fr_r_550_magic_2 | 35.0 | 25000.0 | 2.2 | no booster | no booster|
+| fr_r_550_magic_2 | 35.0 | 25000.0 | 2.2 | no booster | no booster|
 
 ## SU Missiles
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| su_pl7 | 35.0 | 27000.0 | 2.0 | -inf | -inf|
+| su_pl7 | 35.0 | 27000.0 | 2.0 | no booster | no booster|
 | su_r_27er | 35.0 | 55275.0 | 3.2 | 26630.0 | 4.8|
 | su_r_27er | 35.0 | 55275.0 | 3.2 | 26630.0 | 4.8|
 | su_r_27er1 | 35.0 | 55275.0 | 3.2 | 26630.0 | 4.8|
 | su_r_27et | 35.0 | 55275.0 | 3.2 | 26630.0 | 4.8|
 | su_r_27et1 | 35.0 | 55275.0 | 3.2 | 26630.0 | 4.8|
-| su_r_27r | 35.0 | 25125.0 | 6.0 | -inf | -inf|
-| su_r_27r | 35.0 | 25125.0 | 6.0 | -inf | -inf|
-| su_r_27r1 | 35.0 | 25125.0 | 6.0 | -inf | -inf|
-| su_r_27r1 | 35.0 | 25125.0 | 6.0 | -inf | -inf|
-| su_r_27t | 35.0 | 25125.0 | 6.0 | -inf | -inf|
-| su_r_27t1 | 35.0 | 25125.0 | 6.0 | -inf | -inf|
+| su_r_27r | 35.0 | 25125.0 | 6.0 | no booster | no booster|
+| su_r_27r | 35.0 | 25125.0 | 6.0 | no booster | no booster|
+| su_r_27r1 | 35.0 | 25125.0 | 6.0 | no booster | no booster|
+| su_r_27r1 | 35.0 | 25125.0 | 6.0 | no booster | no booster|
+| su_r_27t | 35.0 | 25125.0 | 6.0 | no booster | no booster|
+| su_r_27t1 | 35.0 | 25125.0 | 6.0 | no booster | no booster|
 
 ## US Missiles
 
@@ -87,7 +87,7 @@
 | us_aim_120b | 35.0 | 22300.0 | 1.7 | 13485.0 | 5.3|
 | us_aim_120b | 35.0 | 22300.0 | 1.7 | 13485.0 | 5.3|
 | us_aim_120b | 35.0 | 22300.0 | 1.7 | 13485.0 | 5.3|
-| us_aim_120c_5 | 35.0 | 15542.0 | 7.75 | -inf | -inf|
+| us_aim_120c_5 | 35.0 | 15542.0 | 7.75 | no booster | no booster|
 
 ## FR Missiles
 
@@ -100,52 +100,52 @@
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| su_pl5b | 30.0 | 27900.0 | 2.0 | -inf | -inf|
-| su_pl5b | 30.0 | 27900.0 | 2.0 | -inf | -inf|
-| su_pl5c | 30.0 | 27900.0 | 2.0 | -inf | -inf|
-| su_pl5c | 30.0 | 27900.0 | 2.0 | -inf | -inf|
-| su_r_60 | 30.0 | 9500.0 | 3.0 | -inf | -inf|
-| su_r_60 | 30.0 | 9500.0 | 3.0 | -inf | -inf|
-| su_r_60m | 30.0 | 9500.0 | 3.0 | -inf | -inf|
-| su_r_60m | 30.0 | 9500.0 | 3.0 | -inf | -inf|
-| su_r_60mk | 30.0 | 9500.0 | 3.0 | -inf | -inf|
-| su_r_60mk | 30.0 | 9500.0 | 3.0 | -inf | -inf|
+| su_pl5b | 30.0 | 27900.0 | 2.0 | no booster | no booster|
+| su_pl5b | 30.0 | 27900.0 | 2.0 | no booster | no booster|
+| su_pl5c | 30.0 | 27900.0 | 2.0 | no booster | no booster|
+| su_pl5c | 30.0 | 27900.0 | 2.0 | no booster | no booster|
+| su_r_60 | 30.0 | 9500.0 | 3.0 | no booster | no booster|
+| su_r_60 | 30.0 | 9500.0 | 3.0 | no booster | no booster|
+| su_r_60m | 30.0 | 9500.0 | 3.0 | no booster | no booster|
+| su_r_60m | 30.0 | 9500.0 | 3.0 | no booster | no booster|
+| su_r_60mk | 30.0 | 9500.0 | 3.0 | no booster | no booster|
+| su_r_60mk | 30.0 | 9500.0 | 3.0 | no booster | no booster|
 
 ## US Missiles
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| us_aim9l_i_1_sidewinder | 30.0 | 10800.0 | 5.3 | -inf | -inf|
-| us_aim9l_i_1_sidewinder | 30.0 | 10800.0 | 5.3 | -inf | -inf|
-| us_aim9l_i_sidewinder | 30.0 | 10800.0 | 5.3 | -inf | -inf|
-| us_aim9l_i_sidewinder | 30.0 | 10800.0 | 5.3 | -inf | -inf|
-| us_aim9l_sidewinder | 30.0 | 10800.0 | 5.3 | -inf | -inf|
-| us_aim9l_sidewinder | 30.0 | 10800.0 | 5.3 | -inf | -inf|
-| us_aim9l_sidewinder | 30.0 | 10800.0 | 5.3 | -inf | -inf|
-| us_aim9l_sidewinder | 30.0 | 10800.0 | 5.3 | -inf | -inf|
-| us_aim9m_sidewinder | 30.0 | 10800.0 | 5.3 | -inf | -inf|
-| us_aim9m_sidewinder | 30.0 | 10800.0 | 5.3 | -inf | -inf|
-| us_aim9m_sidewinder | 30.0 | 10800.0 | 5.3 | -inf | -inf|
+| us_aim9l_i_1_sidewinder | 30.0 | 10800.0 | 5.3 | no booster | no booster|
+| us_aim9l_i_1_sidewinder | 30.0 | 10800.0 | 5.3 | no booster | no booster|
+| us_aim9l_i_sidewinder | 30.0 | 10800.0 | 5.3 | no booster | no booster|
+| us_aim9l_i_sidewinder | 30.0 | 10800.0 | 5.3 | no booster | no booster|
+| us_aim9l_sidewinder | 30.0 | 10800.0 | 5.3 | no booster | no booster|
+| us_aim9l_sidewinder | 30.0 | 10800.0 | 5.3 | no booster | no booster|
+| us_aim9l_sidewinder | 30.0 | 10800.0 | 5.3 | no booster | no booster|
+| us_aim9l_sidewinder | 30.0 | 10800.0 | 5.3 | no booster | no booster|
+| us_aim9m_sidewinder | 30.0 | 10800.0 | 5.3 | no booster | no booster|
+| us_aim9m_sidewinder | 30.0 | 10800.0 | 5.3 | no booster | no booster|
+| us_aim9m_sidewinder | 30.0 | 10800.0 | 5.3 | no booster | no booster|
 
 ## CN Missiles
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| cn_pf10 | 25.0 | 35000.0 | 3.5 | -inf | -inf|
-| cn_pl11 | 25.0 | 37500.0 | 3.5 | -inf | -inf|
+| cn_pf10 | 25.0 | 35000.0 | 3.5 | no booster | no booster|
+| cn_pl11 | 25.0 | 37500.0 | 3.5 | no booster | no booster|
 
 ## IL Missiles
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| il_aspide_1a | 25.0 | 37500.0 | 3.5 | -inf | -inf|
+| il_aspide_1a | 25.0 | 37500.0 | 3.5 | no booster | no booster|
 
 ## US Missiles
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| us_aim7e2_dogfight_sparrow | 25.0 | 35000.0 | 2.8 | -inf | -inf|
-| us_aim7e_sparrow | 25.0 | 35000.0 | 2.8 | -inf | -inf|
+| us_aim7e2_dogfight_sparrow | 25.0 | 35000.0 | 2.8 | no booster | no booster|
+| us_aim7e_sparrow | 25.0 | 35000.0 | 2.8 | no booster | no booster|
 | us_aim7f_sparrow | 25.0 | 26940.0 | 4.5 | 6340.0 | 11.0|
 | us_aim7f_sparrow | 25.0 | 26940.0 | 4.5 | 6340.0 | 11.0|
 | us_aim7f_sparrow | 25.0 | 26940.0 | 4.5 | 6340.0 | 11.0|
@@ -160,8 +160,8 @@
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| su_r_24r | 24.0 | 50000.0 | 3.0 | -inf | -inf|
-| su_r_24t | 24.0 | 50000.0 | 3.0 | -inf | -inf|
+| su_r_24r | 24.0 | 50000.0 | 3.0 | no booster | no booster|
+| su_r_24t | 24.0 | 50000.0 | 3.0 | no booster | no booster|
 
 ## CN Missiles
 
@@ -182,49 +182,49 @@
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| su_r13m1 | 20.0 | 26000.0 | 2.0 | -inf | -inf|
-| su_r13m1 | 20.0 | 26000.0 | 2.0 | -inf | -inf|
-| su_r_23r | 20.0 | 60000.0 | 1.85 | -inf | -inf|
-| su_r_23t | 20.0 | 60000.0 | 1.85 | -inf | -inf|
+| su_r13m1 | 20.0 | 26000.0 | 2.0 | no booster | no booster|
+| su_r13m1 | 20.0 | 26000.0 | 2.0 | no booster | no booster|
+| su_r_23r | 20.0 | 60000.0 | 1.85 | no booster | no booster|
+| su_r_23t | 20.0 | 60000.0 | 1.85 | no booster | no booster|
 
 ## US Missiles
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| us_aim9j_sidewinder | 20.0 | 18100.0 | 2.2 | -inf | -inf|
-| us_aim9j_sidewinder | 20.0 | 18100.0 | 2.2 | -inf | -inf|
-| us_aim9n_sidewinder | 20.0 | 18100.0 | 2.2 | -inf | -inf|
-| us_aim9p4_sidewinder | 20.0 | 18100.0 | 2.2 | -inf | -inf|
-| us_aim9p4_sidewinder | 20.0 | 18100.0 | 2.2 | -inf | -inf|
-| us_aim9p_sidewinder | 20.0 | 18100.0 | 2.2 | -inf | -inf|
-| us_aim9p_sidewinder | 20.0 | 18100.0 | 2.2 | -inf | -inf|
+| us_aim9j_sidewinder | 20.0 | 18100.0 | 2.2 | no booster | no booster|
+| us_aim9j_sidewinder | 20.0 | 18100.0 | 2.2 | no booster | no booster|
+| us_aim9n_sidewinder | 20.0 | 18100.0 | 2.2 | no booster | no booster|
+| us_aim9p4_sidewinder | 20.0 | 18100.0 | 2.2 | no booster | no booster|
+| us_aim9p4_sidewinder | 20.0 | 18100.0 | 2.2 | no booster | no booster|
+| us_aim9p_sidewinder | 20.0 | 18100.0 | 2.2 | no booster | no booster|
+| us_aim9p_sidewinder | 20.0 | 18100.0 | 2.2 | no booster | no booster|
 
 ## IL Missiles
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| il_shafrir_2 | 18.0 | 11400.0 | 5.0 | -inf | -inf|
-| il_shafrir_2 | 18.0 | 11400.0 | 5.0 | -inf | -inf|
+| il_shafrir_2 | 18.0 | 11400.0 | 5.0 | no booster | no booster|
+| il_shafrir_2 | 18.0 | 11400.0 | 5.0 | no booster | no booster|
 
 ## US Missiles
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| us_aim9c_sidewinder | 18.0 | 11000.0 | 5.0 | -inf | -inf|
-| us_aim9c_sidewinder | 18.0 | 11000.0 | 5.0 | -inf | -inf|
-| us_aim9c_sidewinder | 18.0 | 11000.0 | 5.0 | -inf | -inf|
-| us_aim9d_sidewinder | 18.0 | 11000.0 | 5.0 | -inf | -inf|
-| us_aim9d_sidewinder | 18.0 | 11000.0 | 5.0 | -inf | -inf|
-| us_aim9d_sidewinder | 18.0 | 11000.0 | 5.0 | -inf | -inf|
-| us_aim9d_sidewinder | 18.0 | 11000.0 | 5.0 | -inf | -inf|
-| us_aim9g_sidewinder | 18.0 | 11000.0 | 5.0 | -inf | -inf|
-| us_aim9g_sidewinder | 18.0 | 11000.0 | 5.0 | -inf | -inf|
-| us_aim9h_sidewinder | 18.0 | 11000.0 | 5.0 | -inf | -inf|
-| us_aim_54a | 17.0 | 14350.0 | 30.0 | -inf | -inf|
-| us_aim_54a | 17.0 | 14350.0 | 30.0 | -inf | -inf|
-| us_aim_54b | 17.0 | 14350.0 | 30.0 | -inf | -inf|
-| us_aim_54c | 17.0 | 14350.0 | 30.0 | -inf | -inf|
-| us_aim_54c | 17.0 | 14350.0 | 30.0 | -inf | -inf|
+| us_aim9c_sidewinder | 18.0 | 11000.0 | 5.0 | no booster | no booster|
+| us_aim9c_sidewinder | 18.0 | 11000.0 | 5.0 | no booster | no booster|
+| us_aim9c_sidewinder | 18.0 | 11000.0 | 5.0 | no booster | no booster|
+| us_aim9d_sidewinder | 18.0 | 11000.0 | 5.0 | no booster | no booster|
+| us_aim9d_sidewinder | 18.0 | 11000.0 | 5.0 | no booster | no booster|
+| us_aim9d_sidewinder | 18.0 | 11000.0 | 5.0 | no booster | no booster|
+| us_aim9d_sidewinder | 18.0 | 11000.0 | 5.0 | no booster | no booster|
+| us_aim9g_sidewinder | 18.0 | 11000.0 | 5.0 | no booster | no booster|
+| us_aim9g_sidewinder | 18.0 | 11000.0 | 5.0 | no booster | no booster|
+| us_aim9h_sidewinder | 18.0 | 11000.0 | 5.0 | no booster | no booster|
+| us_aim_54a | 17.0 | 14350.0 | 30.0 | no booster | no booster|
+| us_aim_54a | 17.0 | 14350.0 | 30.0 | no booster | no booster|
+| us_aim_54b | 17.0 | 14350.0 | 30.0 | no booster | no booster|
+| us_aim_54c | 17.0 | 14350.0 | 30.0 | no booster | no booster|
+| us_aim_54c | 17.0 | 14350.0 | 30.0 | no booster | no booster|
 
 ## FR Missiles
 
@@ -238,14 +238,14 @@
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| su_r13m | 15.0 | 26000.0 | 2.0 | -inf | -inf|
+| su_r13m | 15.0 | 26000.0 | 2.0 | no booster | no booster|
 
 ## US Missiles
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| us_aim7c_sparrow | 15.0 | 32200.0 | 2.04 | -inf | -inf|
-| us_aim7d_sparrow | 15.0 | 41000.0 | 2.1 | -inf | -inf|
+| us_aim7c_sparrow | 15.0 | 32200.0 | 2.04 | no booster | no booster|
+| us_aim7d_sparrow | 15.0 | 41000.0 | 2.1 | no booster | no booster|
 | us_aim92_stinger | 13.0 | 4340.0 | 1.4 | 675.0 | 5.6|
 | us_aim92_stinger | 13.0 | 4340.0 | 1.4 | 675.0 | 5.6|
 | us_aim92_stinger | 13.0 | 4340.0 | 1.4 | 675.0 | 5.6|
@@ -263,32 +263,32 @@
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| il_shafrir_1 | 11.0 | 17263.0 | 2.2 | -inf | -inf|
+| il_shafrir_1 | 11.0 | 17263.0 | 2.2 | no booster | no booster|
 
 ## SU Missiles
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| su_pl2 | 11.0 | 17318.0 | 2.2 | -inf | -inf|
-| su_pl2 | 11.0 | 17318.0 | 2.2 | -inf | -inf|
-| su_r3r | 11.0 | 17318.0 | 2.2 | -inf | -inf|
-| su_r3r | 11.0 | 17318.0 | 2.2 | -inf | -inf|
-| su_r3s | 11.0 | 17318.0 | 2.2 | -inf | -inf|
-| su_r3s | 11.0 | 17318.0 | 2.2 | -inf | -inf|
-| su_r3s | 11.0 | 17318.0 | 2.2 | -inf | -inf|
-| su_r3s | 11.0 | 17318.0 | 2.2 | -inf | -inf|
+| su_pl2 | 11.0 | 17318.0 | 2.2 | no booster | no booster|
+| su_pl2 | 11.0 | 17318.0 | 2.2 | no booster | no booster|
+| su_r3r | 11.0 | 17318.0 | 2.2 | no booster | no booster|
+| su_r3r | 11.0 | 17318.0 | 2.2 | no booster | no booster|
+| su_r3s | 11.0 | 17318.0 | 2.2 | no booster | no booster|
+| su_r3s | 11.0 | 17318.0 | 2.2 | no booster | no booster|
+| su_r3s | 11.0 | 17318.0 | 2.2 | no booster | no booster|
+| su_r3s | 11.0 | 17318.0 | 2.2 | no booster | no booster|
 
 ## US Missiles
 
 | Missile         | Max G Pull | Booster 1 in newton | Booster 1 time | Booster 2 in newton | Booster 2 time |
 |-----------------|------------|---------------------|----------------|---------------------|----------------|
-| us_aim9b_fgw_2_sidewinder | 11.0 | 17263.0 | 2.2 | -inf | -inf|
-| us_aim9b_sidewinder | 11.0 | 17263.0 | 2.2 | -inf | -inf|
-| us_aim9b_sidewinder | 11.0 | 17263.0 | 2.2 | -inf | -inf|
-| us_aim9b_sidewinder | 11.0 | 17263.0 | 2.2 | -inf | -inf|
-| us_aim9b_sidewinder | 11.0 | 17263.0 | 2.2 | -inf | -inf|
-| us_aim9e_sidewinder | 11.0 | 18100.0 | 2.2 | -inf | -inf|
-| us_aim9e_sidewinder | 11.0 | 18100.0 | 2.2 | -inf | -inf|
+| us_aim9b_fgw_2_sidewinder | 11.0 | 17263.0 | 2.2 | no booster | no booster|
+| us_aim9b_sidewinder | 11.0 | 17263.0 | 2.2 | no booster | no booster|
+| us_aim9b_sidewinder | 11.0 | 17263.0 | 2.2 | no booster | no booster|
+| us_aim9b_sidewinder | 11.0 | 17263.0 | 2.2 | no booster | no booster|
+| us_aim9b_sidewinder | 11.0 | 17263.0 | 2.2 | no booster | no booster|
+| us_aim9e_sidewinder | 11.0 | 18100.0 | 2.2 | no booster | no booster|
+| us_aim9e_sidewinder | 11.0 | 18100.0 | 2.2 | no booster | no booster|
 
 ## SU Missiles
 
