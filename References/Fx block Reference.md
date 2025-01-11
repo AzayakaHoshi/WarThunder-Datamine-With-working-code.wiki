@@ -1,5 +1,5 @@
-| fx Names |
-| -------- |
+| fx Block |
+| ------------- |
 | accordion |
 | agitation_translation |
 | bomb_expl_100kg |

@@ -1,5 +1,5 @@
-| fx Names |
-| -------- |
+| action Block |
+| ------------- |
 | fire_after_hit_big |
 | fire_after_hit_huge |
 | fire_after_hit_med |
