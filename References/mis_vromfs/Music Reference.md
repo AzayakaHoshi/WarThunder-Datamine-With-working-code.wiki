@@ -1,0 +1,10 @@
+| music |
+| ------------- |
+| 3_us_guadalcanal |
+| 5_japan_midway_long |
+| action_01 |
+| australia_main_theme |
+| britain_main_theme |
+| japan_main_theme |
+| usa_main_theme |
+| ussr_main_theme |
