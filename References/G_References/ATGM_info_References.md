@@ -26,6 +26,7 @@
 | AGM_22 | 3.0 | 3.2 kN | 1.0 seconds | 0.47 kN | 17.5 seconds |
 | 2000lb_agm_130a | 2.5 | 6.3 kN | 45.0 seconds | no booster | no booster |
 | 2000lb_agm_130a_12 | 2.5 | 6.3 kN | 45.0 seconds | no booster | no booster |
+| agm_119a_penguin_missile | 2.5 | 1.4 kN | 120.0 seconds | no booster | no booster |
 | apkws_m151 | 2.0 | 6.06 kN | 1.1 seconds | no booster | no booster |
 | apkws_m282 | 2.0 | 6.06 kN | 1.1 seconds | no booster | no booster |
 

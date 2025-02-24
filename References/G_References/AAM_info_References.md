@@ -77,7 +77,7 @@
 |-----------------|-------|----------------|------------------|----------------|------------------|
 | mica_em | 50.0 | 20.25 kN | 2.75 seconds | 10.72 kN | 4.0 seconds |
 | r_550_magic | 35.0 | 27.0 kN | 2.0 seconds | no booster | no booster |
-| r_550_magic_2 | 35.0 | 25.0 kN | 2.2 seconds | no booster | no booster |
+| r_550_magic_2 | 35.0 | 27.95 kN | 2.0 seconds | no booster | no booster |
 | matra_super_530d | 30.0 | 38.7 kN | 2.0 seconds | 16.8 kN | 8.0 seconds |
 | matra_super_530f | 20.0 | 38.0 kN | 2.0 seconds | 25.0 kN | 4.0 seconds |
 | r_511_matra | 15.0 | 15.5 kN | 3.0 seconds | 1.76 kN | 13.5 seconds |
