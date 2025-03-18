@@ -5,6 +5,7 @@
 | armoured_glass |
 | camp_tanks |
 | event/anniversary_11/effects/torpedo_launch |
+| event/units/burav/attack |
 | explosion_midair_big |
 | explosion_midair_medium |
 | explosion_midair_small |

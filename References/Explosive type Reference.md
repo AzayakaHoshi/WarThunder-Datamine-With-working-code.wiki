@@ -13,6 +13,7 @@
 | ocfol | 1.62 x TNT | 1.47 x TNT |
 | afx_757 | 1.62 x TNT | 1.4 x TNT |
 | rdx | 1.6 x TNT | 1.4 x TNT |
+| cyclonite | 1.6 x TNT | 1.4 x TNT |
 | h761 | 1.6 x TNT | 1.4 x TNT |
 | ha_41 | 1.6 x TNT | 1.4 x TNT |
 | torpex | 1.6 x TNT | 1.2 x TNT |
@@ -37,6 +38,7 @@
 | ph_salz_h10 | 1.43 x TNT | 1.22 x TNT |
 | ph_salz | 1.43 x TNT | 1.22 x TNT |
 | lx14 | 1.41 x TNT | 1.25 x TNT |
+| trianilite | 1.4 x TNT | 1.4 x TNT |
 | comp_h6 | 1.35 x TNT | 1.35 x TNT |
 | comp_a4w | 1.35 x TNT | 1.35 x TNT |
 | comp_b_mod | 1.35 x TNT | 1.35 x TNT |

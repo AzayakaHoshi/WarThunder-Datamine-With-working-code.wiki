@@ -13,6 +13,7 @@
 | gbu_12_paveway_4 | 6.0 | no booster | no booster | no booster | no booster |
 | gbu_49_paveway_2 | 6.0 | no booster | no booster | no booster | no booster |
 | gbu_50_paveway_2 | 6.0 | no booster | no booster | no booster | no booster |
+| 2000lb_agm62a_walleye2_erdl | 4.0 | no booster | no booster | no booster | no booster |
 | 2000lb_gbu_15v1 | 4.0 | no booster | no booster | no booster | no booster |
 | 2000lb_gbu_15v2 | 4.0 | no booster | no booster | no booster | no booster |
 | 2000lb_gbu_15v21 | 4.0 | no booster | no booster | no booster | no booster |
@@ -37,7 +38,7 @@
 |-----------------|-------|----------------|------------------|----------------|------------------|
 | grom_2 | 8.0 | no booster | no booster | no booster | no booster |
 | kab_250lg | 5.0 | no booster | no booster | no booster | no booster |
-| kab_500k08b | 5.0 | no booster | no booster | no booster | no booster |
+| upab_500b | 5.0 | no booster | no booster | no booster | no booster |
 | kab_1500kr | 4.0 | no booster | no booster | no booster | no booster |
 | kab_1500l | 4.0 | no booster | no booster | no booster | no booster |
 | kab_1500lg | 4.0 | no booster | no booster | no booster | no booster |
@@ -51,6 +52,7 @@
 | kab_50s | 2.45 | no booster | no booster | no booster | no booster |
 | kab_50tv | 2.45 | no booster | no booster | no booster | no booster |
 | umpk_3000 | 2.0 | no booster | no booster | no booster | no booster |
+| umpk_500m62 | 2.0 | no booster | no booster | no booster | no booster |
 
 ## French Missiles
 
@@ -76,3 +78,11 @@
 | ls_500j | 4.0 | no booster | no booster | no booster | no booster |
 | ts_250 | 4.0 | no booster | no booster | no booster | no booster |
 | ls_1000j | 3.0 | no booster | no booster | no booster | no booster |
+
+## Israel Missiles
+
+| Missile         | Max G | Booster 1 (kN) | Booster 1 Time   | Booster 2 (kN) | Booster 2 Time   |
+|-----------------|-------|----------------|------------------|----------------|------------------|
+| spice_1000 | 2.5 | 3.2 kN | 25.0 seconds | no booster | no booster |
+| spice_2000 | 2.5 | 3.2 kN | 25.0 seconds | no booster | no booster |
+| spice_250 | 2.5 | 1.6 kN | 25.0 seconds | no booster | no booster |

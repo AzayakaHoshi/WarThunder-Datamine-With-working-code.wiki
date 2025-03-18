@@ -175,6 +175,12 @@
 - fire_ground_fx
 - fire_ground_medium_fx
 - fire_ground_large_fx
+- fire_ground_med_oil
+- fire_ground_big_oil
+- fire_ground_large_oil
+- fire_ground_med_building
+- fire_ground_big_building
+- fire_ground_large_building
 - smoke_ground_black_fx
 - smoke_ground_fx
 - ground_shock_wave_dust
@@ -1001,6 +1007,10 @@
 - ad_tree_felling_snow_medium
 - ad_tree_felling_leaves_fall_medium
 - tree_expl
+- ad_palm_falling_h03
+- ad_palm_falling_h07
+- ad_palm_falling_h15
+- ad_palm_falling_h25
 - ad_wood_small
 - ad_wood_big
 - ad_shlagbaum
@@ -1027,7 +1037,10 @@
 - ad_water_supply_medium
 - ad_water_supply_puddle_clear
 - ad_water_supply_puddle_dirt
+- ad_buildings_destructions_massive
+- ad_buildings_destructions_large
 - ad_buildings_destructions_big
+- ad_buildings_destructions_med
 - px_fracture_fx
 - px_ground_fx
 - ad_buildings_destructions_part

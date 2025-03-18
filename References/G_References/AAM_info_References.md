@@ -15,6 +15,7 @@
 | aim7e_sparrow | 25.0 | 35.0 kN | 2.8 seconds | no booster | no booster |
 | aim7f_sparrow | 25.0 | 26.94 kN | 4.5 seconds | 6.34 kN | 11.0 seconds |
 | aim7m_sparrow | 25.0 | 26.94 kN | 4.5 seconds | 6.34 kN | 11.0 seconds |
+| aim7p_sparrow | 25.0 | 26.94 kN | 4.5 seconds | 6.34 kN | 11.0 seconds |
 | aim9j_sidewinder | 20.0 | 18.1 kN | 2.2 seconds | no booster | no booster |
 | aim9n_sidewinder | 20.0 | 18.1 kN | 2.2 seconds | no booster | no booster |
 | aim9p4_sidewinder | 20.0 | 18.1 kN | 2.2 seconds | no booster | no booster |
@@ -39,7 +40,7 @@
 | Missile         | Max G | Booster 1 (kN) | Booster 1 Time   | Booster 2 (kN) | Booster 2 Time   |
 |-----------------|-------|----------------|------------------|----------------|------------------|
 | r_77 | 50.0 | 23.0 kN | 6.0 seconds | no booster | no booster |
-| r_77_1 | 50.0 | 34.5 kN | 2.0 seconds | 18.4 kN | 5.0 seconds |
+| r_77_1 | 50.0 | 24.35 kN | 7.0 seconds | no booster | no booster |
 | rvv_ae | 50.0 | 23.0 kN | 6.0 seconds | no booster | no booster |
 | pl8 | 40.0 | 37.67 kN | 0.785 seconds | 20.5 kN | 2.85 seconds |
 | r_73 | 40.0 | 13.75 kN | 5.5 seconds | no booster | no booster |
@@ -88,6 +89,7 @@
 
 | Missile         | Max G | Booster 1 (kN) | Booster 1 Time   | Booster 2 (kN) | Booster 2 Time   |
 |-----------------|-------|----------------|------------------|----------------|------------------|
+| pl8b | 40.0 | 37.67 kN | 0.785 seconds | 20.5 kN | 2.85 seconds |
 | pl12 | 38.0 | 34.96 kN | 2.5 seconds | 12.88 kN | 5.0 seconds |
 | sd10a | 38.0 | 34.96 kN | 2.5 seconds | 12.88 kN | 5.0 seconds |
 | pl9 | 35.0 | 35.2 kN | 1.25 seconds | 16.16 kN | 2.75 seconds |
