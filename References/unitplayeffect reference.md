@@ -53,6 +53,9 @@
 - medium_fuel_fire
 - major_fuel_fire
 - major_fuel_fire_ground
+- major_balloon_smoke
+- major_balloon_fire
+- major_balloon_fire_ground
 - explosion_plane
 - explosion_plane_pieces
 - wrecked_pieces_fire
@@ -476,6 +479,7 @@
 - explosion_toilet
 - hit_flamethrower
 - hit_8_11mm_dirt_dust_ap
+- hit_8_11mm_fabric
 - hit_8_11mm_dirt_ap
 - hit_8_11mm_dirt_he
 - hit_8_11mm_metal_ap
@@ -602,6 +606,7 @@
 - hit_39_58mm_stone_he_rapid
 - hit_39_58mm_water_rapid
 - hit_39_58mm_red_brick_ap_rapid
+- hit_59_80mm_fabric
 - hit_59_80mm_dirt_ap
 - hit_59_80mm_dirt_he
 - hit_59_80mm_metal_ap

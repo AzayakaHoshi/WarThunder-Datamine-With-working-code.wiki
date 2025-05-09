@@ -3,6 +3,7 @@
 | HLBCapture |
 | assaultBot |
 | assistCaptureBot |
+| back_runner |
 | captureBot |
 | carrierBomber |
 | carrierDiveBomber |
@@ -15,18 +16,23 @@
 | coopBomberAttempt |
 | coopBot |
 | coopBotAttempt |
+| crawler |
+| croucher |
 | cutsceneDiveBombTarget |
 | cutsceneFighterVsBomber |
 | cutsceneFighterVsFighter |
 | defaultCTABot |
+| defender |
 | defenderBot |
 | diveBomber |
 | doFrontalPanic |
 | doPanic |
 | eventMissionSimpleEnergyAttack |
+| front_runner |
 | idleBot |
 | instructorBeh |
 | leftTurn |
+| main_seq |
 | missionAssault |
 | missionAssaultT |
 | missionAssaultTutorial |
@@ -45,6 +51,8 @@
 | rearmingBot |
 | recon_micro |
 | rightTurn |
+| runner |
+| runner_wait |
 | seekerBot |
 | sel-energyAttack |
 | shipMissionUnit |
@@ -56,3 +64,6 @@
 | testFighterVsFighter |
 | testFighterVsFighterDM |
 | unitAttackTarget |
+| walker |
+| wanderer |
+| wild_bot |

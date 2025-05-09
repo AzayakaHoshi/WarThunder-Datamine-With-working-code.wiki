@@ -174,6 +174,7 @@
 | hit_39_58mm_wood_he |
 | hit_59_80mm_dirt_ap |
 | hit_59_80mm_dirt_he |
+| hit_59_80mm_fabric |
 | hit_59_80mm_metal_ap |
 | hit_59_80mm_metal_he |
 | hit_59_80mm_red_brick_ap |
@@ -202,6 +203,7 @@
 | hit_8_11mm_dirt_ap |
 | hit_8_11mm_dirt_dust_ap |
 | hit_8_11mm_dirt_he |
+| hit_8_11mm_fabric |
 | hit_8_11mm_metal_ap |
 | hit_8_11mm_metal_he |
 | hit_8_11mm_red_brick_ap |
