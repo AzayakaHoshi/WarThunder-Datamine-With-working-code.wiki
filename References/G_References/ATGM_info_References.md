@@ -24,8 +24,6 @@
 | hellfire_agm_114_f | 6.0 | 6.83 kN | 3.0 seconds | no booster | no booster |
 | hellfire_agm_114_k | 6.0 | 6.83 kN | 3.0 seconds | no booster | no booster |
 | AGM_22 | 3.0 | 3.2 kN | 1.0 seconds | 0.47 kN | 17.5 seconds |
-| 2000lb_agm_130a | 2.5 | 6.3 kN | 45.0 seconds | no booster | no booster |
-| 2000lb_agm_130a_12 | 2.5 | 6.3 kN | 45.0 seconds | no booster | no booster |
 | agm_119a_penguin_missile | 2.5 | 1.4 kN | 120.0 seconds | no booster | no booster |
 | apkws_m151 | 2.0 | 6.06 kN | 1.1 seconds | no booster | no booster |
 | apkws_m282 | 2.0 | 6.06 kN | 1.1 seconds | no booster | no booster |
@@ -35,7 +33,6 @@
 | Missile         | Max G | Booster 1 (kN) | Booster 1 Time   | Booster 2 (kN) | Booster 2 Time   |
 |-----------------|-------|----------------|------------------|----------------|------------------|
 | 9M114 | 15.0 | 6.48 kN | 2.0 seconds | 3.07 kN | 3.0 seconds |
-| 9M120 | 15.0 | 6.48 kN | 2.0 seconds | 3.07 kN | 3.0 seconds |
 | 9M127 | 15.0 | 27.0 kN | 0.28 seconds | 3.5 kN | 7.56 seconds |
 | kh_38ml | 15.0 | 57.5 kN | 2.0 seconds | 25.88 kN | 8.0 seconds |
 | kh_66 | 15.0 | 24.7 kN | 4.9 seconds | no booster | no booster |

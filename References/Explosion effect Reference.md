@@ -8,7 +8,7 @@
 | explosion_midair_rocket_medium |
 | explosion_midair_rocket_small |
 | explosion_midair_small |
-| hit_106_132mm_dirt_ap |
+| hit_106_132mm_metal_ap |
 | hit_106_132mm_metal_he |
 | hit_133_160mm_dirt_he |
 | hit_133_160mm_metal_ap |

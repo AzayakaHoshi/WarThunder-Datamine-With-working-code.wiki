@@ -7,6 +7,7 @@
 | aim_120a | 35.0 | 22.3 kN | 1.7 seconds | 13.48 kN | 5.3 seconds |
 | aim_120b | 35.0 | 22.3 kN | 1.7 seconds | 13.48 kN | 5.3 seconds |
 | aim_120c_5 | 35.0 | 15.54 kN | 7.75 seconds | no booster | no booster |
+| aim_120c_7 | 35.0 | 15.54 kN | 7.75 seconds | no booster | no booster |
 | aim9l_i_1_sidewinder | 30.0 | 10.8 kN | 5.3 seconds | no booster | no booster |
 | aim9l_i_sidewinder | 30.0 | 10.8 kN | 5.3 seconds | no booster | no booster |
 | aim9l_sidewinder | 30.0 | 10.8 kN | 5.3 seconds | no booster | no booster |

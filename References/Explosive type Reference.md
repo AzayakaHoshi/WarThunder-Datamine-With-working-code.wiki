@@ -47,6 +47,7 @@
 | comp_b | 1.31 x TNT | 1.27 x TNT |
 | rdx_petn | 1.3 x TNT | 1.3 x TNT |
 | tp_88 | 1.3 x TNT | 1.3 x TNT |
+| tg_50 | 1.3 x TNT | 1.3 x TNT |
 | rdx_tnt | 1.28 x TNT | 1.28 x TNT |
 | rdx_pwx | 1.28 x TNT | 1.28 x TNT |
 | rdx_aluminium | 1.28 x TNT | 1.28 x TNT |
