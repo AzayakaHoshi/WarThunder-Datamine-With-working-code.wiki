@@ -4,6 +4,8 @@
 | alarm_heatseeker_scan |
 | alarm_spin_scan |
 | armoured_glass |
+| bomb_expl_200kg |
+| bomb_expl_500kg |
 | camp_tanks |
 | dust_expanding_pyro |
 | dust_expanding_smoke |
